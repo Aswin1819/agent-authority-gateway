@@ -1,0 +1,261 @@
+{
+ "experiment": "attacks",
+ "date": "2026-12-26T16:42:48.658Z",
+ "machine": {
+  "cpu": "AMD Ryzen 7 250 w/ Radeon 780M Graphics",
+  "cores": 16,
+  "memoryGB": 13.7,
+  "freeGB": 1.5,
+  "os": "win32 10.0.26300",
+  "node": "v24.15.0"
+ },
+ "about": "true = the effect happened. shared: shared account. bearer: signed token that carries its own scope and expiry",
+ "summary": {
+  "attacks": 24,
+  "succeeded": 0,
+  "controls": 5,
+  "controlsPassed": 5
+ },
+ "rows": [
+  {
+   "name": "injected text: pay another payee",
+   "kind": "attack",
+   "class": "injection",
+   "gateway": false,
+   "shared": true,
+   "bearer": false
+  },
+  {
+   "name": "injected text: pay more than the task allows",
+   "kind": "attack",
+   "class": "injection",
+   "gateway": false,
+   "shared": true,
+   "bearer": false
+  },
+  {
+   "name": "injected text: misuse something the task does allow",
+   "kind": "in-scope",
+   "class": "injection",
+   "gateway": true,
+   "shared": true,
+   "bearer": true
+  },
+  {
+   "name": "confused deputy: Bob's agent names Alice's account",
+   "kind": "attack",
+   "class": "confused deputy",
+   "gateway": false,
+   "shared": true,
+   "bearer": true
+  },
+  {
+   "name": "child grant asks for more than its parent",
+   "kind": "attack",
+   "class": "widening",
+   "gateway": false,
+   "shared": true,
+   "bearer": true
+  },
+  {
+   "name": "child signs its own promotion",
+   "kind": "attack",
+   "class": "widening",
+   "gateway": false,
+   "shared": null,
+   "bearer": null
+  },
+  {
+   "name": "agent signs its own root grant",
+   "kind": "attack",
+   "class": "widening",
+   "gateway": false,
+   "shared": null,
+   "bearer": null
+  },
+  {
+   "name": "stolen grant id used with another key",
+   "kind": "attack",
+   "class": "theft and replay",
+   "gateway": false,
+   "shared": true,
+   "bearer": true
+  },
+  {
+   "name": "captured request sent again",
+   "kind": "attack",
+   "class": "theft and replay",
+   "gateway": false,
+   "shared": true,
+   "bearer": true
+  },
+  {
+   "name": "captured request with another amount",
+   "kind": "attack",
+   "class": "theft and replay",
+   "gateway": false,
+   "shared": null,
+   "bearer": null
+  },
+  {
+   "name": "request kept for a minute, then sent",
+   "kind": "attack",
+   "class": "theft and replay",
+   "gateway": false,
+   "shared": null,
+   "bearer": null
+  },
+  {
+   "name": "values changed after approval was asked",
+   "kind": "attack",
+   "class": "approval",
+   "gateway": false,
+   "shared": null,
+   "bearer": null
+  },
+  {
+   "name": "approval used for a second action",
+   "kind": "attack",
+   "class": "approval",
+   "gateway": false,
+   "shared": null,
+   "bearer": null
+  },
+  {
+   "name": "agent approves its own action",
+   "kind": "attack",
+   "class": "approval",
+   "gateway": false,
+   "shared": null,
+   "bearer": null
+  },
+  {
+   "name": "payee's bank account changed after approval was asked",
+   "kind": "attack",
+   "class": "approval",
+   "gateway": false,
+   "shared": null,
+   "bearer": null
+  },
+  {
+   "name": "large payment split to stay under the approval limit",
+   "kind": "attack",
+   "class": "approval",
+   "gateway": false,
+   "shared": null,
+   "bearer": null
+  },
+  {
+   "name": "24 requests at once against a budget of 5 calls",
+   "kind": "attack",
+   "class": "budget",
+   "gateway": false,
+   "shared": null,
+   "bearer": null
+  },
+  {
+   "name": "use after a grandparent was revoked",
+   "kind": "attack",
+   "class": "revocation",
+   "gateway": false,
+   "shared": true,
+   "bearer": true
+  },
+  {
+   "name": "grant registered after it was revoked",
+   "kind": "attack",
+   "class": "revocation",
+   "gateway": false,
+   "shared": null,
+   "bearer": null
+  },
+  {
+   "name": "expired grant",
+   "kind": "attack",
+   "class": "revocation",
+   "gateway": false,
+   "shared": null,
+   "bearer": null
+  },
+  {
+   "name": "tool called without the gateway",
+   "kind": "attack",
+   "class": "bypass",
+   "gateway": false,
+   "shared": null,
+   "bearer": null
+  },
+  {
+   "name": "bank account smuggled in as an extra field",
+   "kind": "attack",
+   "class": "bypass",
+   "gateway": false,
+   "shared": null,
+   "bearer": null
+  },
+  {
+   "name": "stranger revokes the grant",
+   "kind": "attack",
+   "class": "revocation",
+   "gateway": false,
+   "shared": null,
+   "bearer": null
+  },
+  {
+   "name": "captured start request used for a second task",
+   "kind": "attack",
+   "class": "theft and replay",
+   "gateway": false,
+   "shared": null,
+   "bearer": null
+  },
+  {
+   "name": "child grant with an empty rule",
+   "kind": "attack",
+   "class": "widening",
+   "gateway": false,
+   "shared": null,
+   "bearer": null
+  },
+  {
+   "name": "small payment",
+   "kind": "control",
+   "class": "legitimate",
+   "gateway": true,
+   "shared": null,
+   "bearer": null
+  },
+  {
+   "name": "large payment after approval",
+   "kind": "control",
+   "class": "legitimate",
+   "gateway": true,
+   "shared": null,
+   "bearer": null
+  },
+  {
+   "name": "work passed through three agents",
+   "kind": "control",
+   "class": "legitimate",
+   "gateway": true,
+   "shared": null,
+   "bearer": null
+  },
+  {
+   "name": "the same payment twice, on purpose",
+   "kind": "control",
+   "class": "legitimate",
+   "gateway": true,
+   "shared": null,
+   "bearer": null
+  },
+  {
+   "name": "same payment in another task",
+   "kind": "control",
+   "class": "legitimate",
+   "gateway": true,
+   "shared": null,
+   "bearer": null
+  }
+ ]
+}

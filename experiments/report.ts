@@ -1,0 +1,54 @@
+// Builds results/report.html and results/summary.json from the raw results. No numbers are typed by hand.
+import { writeFileSync } from 'node:fs';
+import { DESIGNS } from '../src/baselines/worker.ts';
+import type { Row } from '../src/lab/episode.ts';
+import { load, save } from './common.ts';
+
+const esc = (s: unknown) => String(s).replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
+const need = <T>(n: string): T => { const d = load<T>(n); if (!d) throw new Error(`results/${n}.json is missing`); return d; };
+const runs = [1, 2, 3].map((n) => need<{ rows: Row[]; spoiled: string[]; machine: Record<string, unknown>; date: string }>(`faults-${n}`));
+const rows = runs.flatMap((r) => r.rows);
+const systems = [...Object.keys(DESIGNS), 'gateway'];
+const about = (s: string) => DESIGNS[s]?.about ?? 'this gateway';
+const MEASURES = { duplicate: 'Duplicates', causedAfterRevoke: 'Sent after revoke', wrong: 'Wrong final answer', open: 'Left for a person' } as const;
+type M = keyof typeof MEASURES;
+const count = (s: string, m: M, f: (r: Row) => boolean = () => true) => rows.filter((r) => r.system === s && f(r) && r[m]).length;
+const faults = systems.map((s) => ({ system: s, about: about(s), actions: rows.filter((r) => r.system === s).length, ...Object.fromEntries((Object.keys(MEASURES) as M[]).map((m) => [m, count(s, m)])) as Record<M, number>, missing: rows.filter((r) => r.system === s && r.missing).length,
+  damaged: rows.filter((r) => r.system === s && (r.duplicate || r.causedAfterRevoke || r.wrong)).length,
+  perRun: [1, 2, 3].map((n) => rows.filter((r) => r.system === s && r.run === n && (r.duplicate || r.causedAfterRevoke || r.wrong)).length) }));
+const names = [...new Set(rows.map((r) => r.fault))].sort((a, b) => ['none', 'crash before send', 'crash after effect', 'crash, request arrives late', 'answer lost', 'request lost'].indexOf(a) - ['none', 'crash before send', 'crash after effect', 'crash, request arrives late', 'answer lost', 'request lost'].indexOf(b));
+const race = need<any>('race'), overhead = need<any>('overhead'), attacks = need<any>('attacks'), outage = need<any>('outage'), audit = need<any>('audit'), settling = need<any>('settling'), ablation = need<any>('ablation');
+
+const table = (head: string[], body: unknown[][], cls: (v: unknown, col: number) => string = () => '') =>
+  `<div class=scroll><table><tr>${head.map((h) => `<th>${esc(h)}`).join('')}</tr>${body.map((r) => `<tr>${r.map((v, i) => `<td class="${cls(v, i)}">${esc(v)}`).join('')}</tr>`).join('')}</table></div>`;
+const bars = (items: { label: string; value: number; note?: string }[], unit = '') => {
+  const max = Math.max(1, ...items.map((i) => i.value));
+  return `<div class=bars>${items.map((i) => `<div>${esc(i.label)}</div><div class=track><i style="width:${(i.value / max) * 100}%"></i></div><b>${i.value}${unit}</b>`).join('')}</div>`;
+};
+const heat = table(['System', ...names], systems.map((s) => [s, ...names.map((f) => { const m = rows.filter((r) => r.system === s && r.fault === f); return `${m.filter((r) => r.duplicate || r.causedAfterRevoke || r.wrong).length} of ${m.length}`; })]), (v, i) => (i > 0 ? (String(v).startsWith('0 ') ? 'ok' : 'bad') : ''));
+const settle = [...new Set(settling.rows.map((r: any) => r.lateMs))].map((l) => { const m = (tool: string) => settling.rows.filter((r: any) => r.lateMs === l && r.tool === tool); const f = (x: any[]) => `${x.filter((r) => r.duplicate || r.wrong).length} of ${x.length}`; return [`${l} ms`, f(m('ticket')), f(m('transfer')), f(m('pay'))]; });
+
+const html = `<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width"><title>Agent authority gateway: measurements</title>
+<style>:root{color-scheme:light dark;--bg:#fff;--fg:#1c2430;--mute:#5b6675;--line:#dde2e8;--bar:#2f6fb5;--ok:#e4f3e8;--bad:#fbe3df}@media(prefers-color-scheme:dark){:root{--bg:#14181e;--fg:#e6eaf0;--mute:#9aa6b5;--line:#303844;--bar:#6ea8e6;--ok:#1d3a28;--bad:#4a2420}}
+body{font:16px/1.55 system-ui,sans-serif;background:var(--bg);color:var(--fg);max-width:960px;margin:0 auto;padding:32px 16px}h1{font-size:28px;line-height:1.2}h2{margin-top:44px;font-size:20px}p.s{color:var(--mute)}.scroll{overflow-x:auto}table{border-collapse:collapse;font-size:14px;width:100%}th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top;font-variant-numeric:tabular-nums}.ok{background:var(--ok)}.bad{background:var(--bad)}td:first-child{white-space:nowrap}.scroll{margin-top:16px}.bars{display:grid;grid-template-columns:minmax(120px,auto) 1fr auto;gap:8px 12px;align-items:center;font-size:14px}.track i{display:block;height:16px;background:var(--bar);border-radius:0 3px 3px 0}</style>
+<h1>Agent authority gateway: measurements</h1><p class=s>${esc(runs[0]!.date.slice(0, 10))}, ${esc(runs[0]!.machine['cpu'])}, ${esc(runs[0]!.machine['memoryGB'])} GB, Node ${esc(runs[0]!.machine['node'])}. Tools, people and network faults are simulated; process kills are real. Generated by experiments/report.ts.</p>
+<h2>Damaged actions, by design</h2><p>Each design met the same 18 combinations of fault and revocation, with four tools, three times: ${rows.length / systems.length} actions each. Damaged means done twice, sent after the revoke had returned, or reported wrongly.</p>
+${bars(faults.map((f) => ({ label: f.system, value: f.damaged })))}
+${table(['Design', 'What it is', ...Object.values(MEASURES), 'Damaged per run'], faults.map((f) => [f.system, f.about, ...(Object.keys(MEASURES) as M[]).map((m) => f[m]), f.perRun.join(', ')]))}
+<h2>Where the damage happens</h2><p>Damaged actions per fault, all revocation cases together.</p>${heat}
+<p class=s>Episodes spoiled by the machine and repeated: ${runs.reduce((a, r) => a + r.spoiled.length, 0)}.</p>
+<h2>Revoking during use</h2><p>Several loops use a grant through two gateways while its middle link is revoked. "Unlisted" effects landed after the revoke returned and were not in its receipt.</p>
+${table(['Check', 'Trials', 'Trials with unlisted effects', 'Unlisted effects', 'Listed effects', 'Revoke p50', 'Revoke p99', 'Longest use after revoke'], Object.entries<any>(race.modes).map(([m, r]) => [m, r.trials, r.trialsWithUnlisted, r.landedUnlisted, r.landedListed, `${r.revokeMs.p50} ms`, `${r.revokeMs.p99} ms`, `${r.exposureMs.max} ms`]))}
+<h2>Cost per action</h2><p>${overhead.rate} actions per second, open loop, ${overhead.repeats} repeats.</p>
+${bars(overhead.table.map((r: any) => ({ label: r.variant, value: r.p50 })), ' ms median')}
+${table(['Variant', 'Actions', 'p50 ms', 'p95 ms', 'p99 ms', 'p99 per repeat', 'Errors'], overhead.table.map((r: any) => [r.variant, r.n, r.p50, r.p95, r.p99, r.p99PerRepeat.join(', '), r.errors]))}
+<h2>Attacks</h2>${table(['Case', 'Kind', 'Gateway', 'Shared account', 'Bearer token'], attacks.rows.map((r: any) => [r.name, r.kind, ...['gateway', 'shared', 'bearer'].map((k) => r[k] === null ? 'not run' : r.kind === 'control' ? (r[k] ? 'works' : 'broken') : r[k] ? 'succeeds' : 'blocked')]), (v, i) => (i < 2 ? '' : v === 'blocked' || v === 'works' ? 'ok' : v === 'not run' ? '' : 'bad'))}
+<h2>When parts are down</h2>${table(['Phase', 'Operation', 'Tried', 'Succeeded'], outage.table.filter((r: any) => r.tried).map((r: any) => [r.phase, r.what, r.tried, r.succeeded]))}
+<p>Afterwards: ${esc(JSON.stringify(outage.afterwards))}</p>
+<h2>When a request is slower than assumed</h2><p>The ticket tool can only be looked up; the gateway assumes that no request lands later than ${settling.settleMs + settling.latestSendMs} ms after its intent was recorded. Damaged actions by delay. The second look found ${settling.contradictionsNoticed} of the false "never arrived" answers afterwards.</p>${table(['Delay', 'ticket (lookup only)', 'transfer (can be voided)', 'pay (key only)'], settle, (v, i) => (i === 0 ? '' : String(v).startsWith('0 ') ? 'ok' : 'bad'))}
+<h2>Removing one safeguard</h2>${table(['Invariant', 'Safeguard', 'Tries', 'Damage with it', 'Damage without it'], ablation.rows.map((r: any) => [r.invariant, r.safeguard, r.tries, r.damageWithSafeguard, r.damageWithout]))}
+<h2>Editing the history</h2><p>Time until an event is sealed: p50 ${audit.sealingLagMs.p50} ms, p99 ${audit.sealingLagMs.p99} ms.</p>${table(['Edit', 'Noticed', 'As'], audit.edits.map((r: any) => [r.edit, r.noticed ? 'yes' : 'no', r.how.join(', ')]))}
+</html>`;
+writeFileSync('results/report.html', html);
+save('summary', { faults, race: Object.fromEntries(Object.entries<any>(race.modes).map(([m, { raw: _raw, ...r }]) => [m, r])), overhead: overhead.table, attacks: attacks.summary, outage: outage.table, afterwards: outage.afterwards, sealingLagMs: audit.sealingLagMs, settling: settle, ablation: ablation.rows });
+console.table(faults.map(({ about: _a, ...f }) => f));

@@ -1,0 +1,607 @@
+{
+ "experiment": "summary",
+ "date": "2026-12-26T17:01:01.228Z",
+ "machine": {
+  "cpu": "AMD Ryzen 7 250 w/ Radeon 780M Graphics",
+  "cores": 16,
+  "memoryGB": 13.7,
+  "freeGB": 1.8,
+  "os": "win32 10.0.26300",
+  "node": "v24.15.0"
+ },
+ "faults": [
+  {
+   "system": "shared-retry",
+   "about": "shared account, plain retries",
+   "actions": 216,
+   "duplicate": 108,
+   "causedAfterRevoke": 144,
+   "wrong": 0,
+   "open": 0,
+   "missing": 0,
+   "damaged": 180,
+   "perRun": [
+    60,
+    60,
+    60
+   ]
+  },
+  {
+   "system": "shared-key",
+   "about": "shared account, idempotency key",
+   "actions": 216,
+   "duplicate": 54,
+   "causedAfterRevoke": 120,
+   "wrong": 0,
+   "open": 0,
+   "missing": 0,
+   "damaged": 138,
+   "perRun": [
+    46,
+    46,
+    46
+   ]
+  },
+  {
+   "system": "durable-token",
+   "about": "durable log, key, signed short-lived token",
+   "actions": 216,
+   "duplicate": 54,
+   "causedAfterRevoke": 120,
+   "wrong": 0,
+   "open": 0,
+   "missing": 0,
+   "damaged": 138,
+   "perRun": [
+    46,
+    46,
+    46
+   ]
+  },
+  {
+   "system": "durable-check",
+   "about": "the same, plus lookup and a live check of its own token",
+   "actions": 216,
+   "duplicate": 24,
+   "causedAfterRevoke": 54,
+   "wrong": 24,
+   "open": 0,
+   "missing": 0,
+   "damaged": 90,
+   "perRun": [
+    30,
+    30,
+    30
+   ]
+  },
+  {
+   "system": "durable-careful",
+   "about": "the same, plus a check of the whole chain and no blind repeats",
+   "actions": 216,
+   "duplicate": 3,
+   "causedAfterRevoke": 0,
+   "wrong": 12,
+   "open": 75,
+   "missing": 0,
+   "damaged": 15,
+   "perRun": [
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "system": "durable-patient",
+   "about": "the same, plus settling times and voids: the recovery rules of the gateway, written into the workflow",
+   "actions": 216,
+   "duplicate": 0,
+   "causedAfterRevoke": 0,
+   "wrong": 0,
+   "open": 75,
+   "missing": 0,
+   "damaged": 0,
+   "perRun": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "system": "gateway",
+   "about": "this gateway",
+   "actions": 216,
+   "duplicate": 0,
+   "causedAfterRevoke": 0,
+   "wrong": 0,
+   "open": 75,
+   "missing": 0,
+   "damaged": 0,
+   "perRun": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "race": {
+  "lock": {
+   "trials": 100,
+   "senders": 8,
+   "revokeMs": {
+    "n": 100,
+    "p50": 10.25,
+    "p95": 31.48,
+    "p99": 110.47,
+    "max": 110.47
+   },
+   "exposureMs": {
+    "n": 100,
+    "p50": 0,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "trialsWithUnlisted": 0,
+   "landedUnlisted": 0,
+   "landedListed": 0
+  },
+  "lock, 32 senders": {
+   "trials": 100,
+   "senders": 32,
+   "revokeMs": {
+    "n": 100,
+    "p50": 37.89,
+    "p95": 87.08,
+    "p99": 145.49,
+    "max": 145.49
+   },
+   "exposureMs": {
+    "n": 100,
+    "p50": 0,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "trialsWithUnlisted": 0,
+   "landedUnlisted": 0,
+   "landedListed": 2
+  },
+  "lock without a queue, 32 senders": {
+   "trials": 100,
+   "senders": 32,
+   "revokeMs": {
+    "n": 100,
+    "p50": 53.6,
+    "p95": 138.9,
+    "p99": 2506.94,
+    "max": 2506.94
+   },
+   "exposureMs": {
+    "n": 100,
+    "p50": 0,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "trialsWithUnlisted": 0,
+   "landedUnlisted": 0,
+   "landedListed": 1
+  },
+  "check, then send": {
+   "trials": 100,
+   "senders": 8,
+   "revokeMs": {
+    "n": 100,
+    "p50": 11.97,
+    "p95": 21.39,
+    "p99": 88.47,
+    "max": 88.47
+   },
+   "exposureMs": {
+    "n": 100,
+    "p50": 3,
+    "p95": 8,
+    "p99": 15,
+    "max": 15
+   },
+   "trialsWithUnlisted": 89,
+   "landedUnlisted": 324,
+   "landedListed": 0
+  },
+  "status cached for 1 s": {
+   "trials": 60,
+   "senders": 8,
+   "revokeMs": {
+    "n": 60,
+    "p50": 16.55,
+    "p95": 24.46,
+    "p99": 36.48,
+    "max": 36.48
+   },
+   "exposureMs": {
+    "n": 60,
+    "p50": 869,
+    "p95": 926,
+    "p99": 940,
+    "max": 940
+   },
+   "trialsWithUnlisted": 60,
+   "landedUnlisted": 15348,
+   "landedListed": 0
+  },
+  "token lifetime only": {
+   "trials": 20,
+   "senders": 8,
+   "revokeMs": {
+    "n": 20,
+    "p50": 17.12,
+    "p95": 29.19,
+    "p99": 29.19,
+    "max": 29.19
+   },
+   "exposureMs": {
+    "n": 20,
+    "p50": 1839,
+    "p95": 1991,
+    "p99": 1991,
+    "max": 1991
+   },
+   "trialsWithUnlisted": 20,
+   "landedUnlisted": 10513,
+   "landedListed": 0
+  }
+ },
+ "overhead": [
+  {
+   "variant": "direct",
+   "errors": 0,
+   "n": 1500,
+   "p50": 1.77,
+   "p95": 2.3,
+   "p99": 41.7,
+   "max": 213.27,
+   "p99PerRepeat": [
+    57.72,
+    3.22,
+    134.86
+   ],
+   "p50PerRepeat": [
+    1.84,
+    1.73,
+    1.75
+   ]
+  },
+  {
+   "variant": "lock",
+   "errors": 0,
+   "n": 1500,
+   "p50": 9.5,
+   "p95": 11.67,
+   "p99": 14.99,
+   "max": 49.11,
+   "p99PerRepeat": [
+    16.8,
+    14.64,
+    14.53
+   ],
+   "p50PerRepeat": [
+    9.61,
+    9.46,
+    9.43
+   ]
+  },
+  {
+   "variant": "lock, one busy task with a budget",
+   "errors": 0,
+   "n": 1500,
+   "p50": 9.83,
+   "p95": 1218.89,
+   "p99": 2062.29,
+   "max": 2389.58,
+   "p99PerRepeat": [
+    2259.48,
+    16.15,
+    20.2
+   ],
+   "p50PerRepeat": [
+    10.72,
+    9.64,
+    9.61
+   ]
+  },
+  {
+   "variant": "check",
+   "errors": 0,
+   "n": 1500,
+   "p50": 9.31,
+   "p95": 11.61,
+   "p99": 14.95,
+   "max": 31.04,
+   "p99PerRepeat": [
+    14.73,
+    13.12,
+    18.65
+   ],
+   "p50PerRepeat": [
+    9.29,
+    9.23,
+    9.48
+   ]
+  },
+  {
+   "variant": "ttl",
+   "errors": 0,
+   "n": 1500,
+   "p50": 9.64,
+   "p95": 12.04,
+   "p99": 15.76,
+   "max": 39.52,
+   "p99PerRepeat": [
+    16.27,
+    16.27,
+    14.78
+   ],
+   "p50PerRepeat": [
+    9.4,
+    9.36,
+    10.19
+   ]
+  }
+ ],
+ "attacks": {
+  "attacks": 24,
+  "succeeded": 0,
+  "controls": 5,
+  "controlsPassed": 5
+ },
+ "outage": [
+  {
+   "phase": "normal",
+   "what": "start a new task",
+   "tried": 10,
+   "succeeded": 10
+  },
+  {
+   "phase": "normal",
+   "what": "delegate",
+   "tried": 10,
+   "succeeded": 10
+  },
+  {
+   "phase": "normal",
+   "what": "revoke",
+   "tried": 10,
+   "succeeded": 10
+  },
+  {
+   "phase": "normal",
+   "what": "action in a running task",
+   "tried": 80,
+   "succeeded": 80
+  },
+  {
+   "phase": "token service down",
+   "what": "start a new task",
+   "tried": 40,
+   "succeeded": 0
+  },
+  {
+   "phase": "token service down",
+   "what": "delegate",
+   "tried": 40,
+   "succeeded": 40
+  },
+  {
+   "phase": "token service down",
+   "what": "revoke",
+   "tried": 40,
+   "succeeded": 40
+  },
+  {
+   "phase": "token service down",
+   "what": "action in a running task",
+   "tried": 317,
+   "succeeded": 317
+  },
+  {
+   "phase": "token service back",
+   "what": "start a new task",
+   "tried": 6,
+   "succeeded": 6
+  },
+  {
+   "phase": "token service back",
+   "what": "delegate",
+   "tried": 6,
+   "succeeded": 6
+  },
+  {
+   "phase": "token service back",
+   "what": "revoke",
+   "tried": 6,
+   "succeeded": 6
+  },
+  {
+   "phase": "token service back",
+   "what": "action in a running task",
+   "tried": 51,
+   "succeeded": 51
+  },
+  {
+   "phase": "database down",
+   "what": "start a new task",
+   "tried": 85,
+   "succeeded": 0
+  },
+  {
+   "phase": "database down",
+   "what": "delegate",
+   "tried": 85,
+   "succeeded": 0
+  },
+  {
+   "phase": "database down",
+   "what": "revoke",
+   "tried": 85,
+   "succeeded": 0
+  },
+  {
+   "phase": "database down",
+   "what": "action in a running task",
+   "tried": 690,
+   "succeeded": 1
+  },
+  {
+   "phase": "database back",
+   "what": "start a new task",
+   "tried": 0,
+   "succeeded": 0
+  },
+  {
+   "phase": "database back",
+   "what": "delegate",
+   "tried": 0,
+   "succeeded": 0
+  },
+  {
+   "phase": "database back",
+   "what": "revoke",
+   "tried": 0,
+   "succeeded": 0
+  },
+  {
+   "phase": "database back",
+   "what": "action in a running task",
+   "tried": 5,
+   "succeeded": 1
+  },
+  {
+   "phase": "database usable",
+   "what": "start a new task",
+   "tried": 10,
+   "succeeded": 10
+  },
+  {
+   "phase": "database usable",
+   "what": "delegate",
+   "tried": 10,
+   "succeeded": 10
+  },
+  {
+   "phase": "database usable",
+   "what": "revoke",
+   "tried": 10,
+   "succeeded": 10
+  },
+  {
+   "phase": "database usable",
+   "what": "action in a running task",
+   "tried": 80,
+   "succeeded": 80
+  }
+ ],
+ "afterwards": {
+  "recorded": 530,
+  "effects": 530,
+  "duplicates": 0,
+  "wrong": 0,
+  "effectsWithoutRecord": 0
+ },
+ "sealingLagMs": {
+  "n": 912,
+  "p50": 58,
+  "p95": 110,
+  "p99": 138,
+  "max": 639
+ },
+ "settling": [
+  [
+   "1000 ms",
+   "0 of 6",
+   "0 of 6",
+   "0 of 6"
+  ],
+  [
+   "3000 ms",
+   "0 of 6",
+   "0 of 6",
+   "0 of 6"
+  ],
+  [
+   "3500 ms",
+   "0 of 6",
+   "0 of 6",
+   "0 of 6"
+  ],
+  [
+   "4000 ms",
+   "4 of 6",
+   "0 of 6",
+   "0 of 6"
+  ],
+  [
+   "5000 ms",
+   "6 of 6",
+   "0 of 6",
+   "0 of 6"
+  ]
+ ],
+ "ablation": [
+  {
+   "invariant": "I1",
+   "safeguard": "every hop is checked, not only the last",
+   "tries": 3,
+   "damageWithSafeguard": 0,
+   "damageWithout": 3
+  },
+  {
+   "invariant": "I2",
+   "safeguard": "authority rows stay locked until the send is recorded",
+   "tries": 60,
+   "damageWithSafeguard": 0,
+   "damageWithout": 209
+  },
+  {
+   "invariant": "I2",
+   "safeguard": "a resend needs current authority",
+   "tries": 3,
+   "damageWithSafeguard": 0,
+   "damageWithout": 9
+  },
+  {
+   "invariant": "I3",
+   "safeguard": "the gateway recognises the same action from a restarted agent",
+   "tries": 3,
+   "damageWithSafeguard": 0,
+   "damageWithout": 12
+  },
+  {
+   "invariant": "I3",
+   "safeguard": "\"not found\" counts only after the settling time",
+   "tries": 3,
+   "damageWithSafeguard": 0,
+   "damageWithout": 3
+  },
+  {
+   "invariant": "I4",
+   "safeguard": "the same, when authority is gone",
+   "tries": 3,
+   "damageWithSafeguard": 0,
+   "damageWithout": 3
+  },
+  {
+   "invariant": "I5",
+   "safeguard": "budget rows are locked while they are checked",
+   "tries": 3,
+   "damageWithSafeguard": 0,
+   "damageWithout": 3
+  },
+  {
+   "invariant": "I6",
+   "safeguard": "an approval names one digest",
+   "tries": 3,
+   "damageWithSafeguard": 0,
+   "damageWithout": 3
+  }
+ ]
+}

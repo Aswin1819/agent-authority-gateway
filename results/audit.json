@@ -1,0 +1,115 @@
+{
+ "experiment": "audit",
+ "date": "2026-12-26T16:46:23.664Z",
+ "machine": {
+  "cpu": "AMD Ryzen 7 250 w/ Radeon 780M Graphics",
+  "cores": 16,
+  "memoryGB": 13.7,
+  "freeGB": 1.9,
+  "os": "win32 10.0.26300",
+  "node": "v24.15.0"
+ },
+ "events": 912,
+ "cleanFindings": [],
+ "sealingLagMs": {
+  "n": 912,
+  "p50": 58,
+  "p95": 110,
+  "p99": 138,
+  "max": 639
+ },
+ "edits": [
+  {
+   "edit": "change an amount in a request",
+   "noticed": true,
+   "how": [
+    "event_changed",
+    "request_not_explained",
+    "send_not_explained"
+   ]
+  },
+  {
+   "edit": "delete one event",
+   "noticed": true,
+   "how": [
+    "missing_event",
+    "event_changed",
+    "table_differs: action is done, history says sent"
+   ]
+  },
+  {
+   "edit": "swap two events",
+   "noticed": true,
+   "how": [
+    "event_changed"
+   ]
+  },
+  {
+   "edit": "cut off the last ten events",
+   "noticed": true,
+   "how": [
+    "history_cut_short",
+    "table_differs: grants 5ff957f2-64a9-4bc5-8b00-27afff4be3eb",
+    "table_differs: action is done, history says sent"
+   ]
+  },
+  {
+   "edit": "replace the approval with a copy from someone else",
+   "noticed": true,
+   "how": [
+    "event_changed",
+    "approval_does_not_match",
+    "send_without_approval"
+   ]
+  },
+  {
+   "edit": "add an invented send at the end",
+   "noticed": true,
+   "how": [
+    "sent_not_explained"
+   ]
+  },
+  {
+   "edit": "rewrite everything and recompute every hash",
+   "noticed": true,
+   "how": [
+    "history_rewritten",
+    "request_not_explained",
+    "send_not_explained"
+   ]
+  },
+  {
+   "edit": "make a revoked grant valid again in the grants table",
+   "noticed": true,
+   "how": [
+    "table_differs: grants 5ff957f2-64a9-4bc5-8b00-27afff4be3eb"
+   ]
+  },
+  {
+   "edit": "mark a paid action as never done",
+   "noticed": true,
+   "how": [
+    "table_differs: action is stopped, history says done"
+   ]
+  },
+  {
+   "edit": "repoint a payee with logging switched off",
+   "noticed": true,
+   "how": [
+    "table_differs: payees acme"
+   ]
+  },
+  {
+   "edit": "remove the witness file",
+   "noticed": true,
+   "how": [
+    "witness_missing"
+   ]
+  },
+  {
+   "edit": "change an event before it is sealed (expected: not noticed)",
+   "noticed": false,
+   "how": []
+  }
+ ]
+}

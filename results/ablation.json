@@ -1,0 +1,70 @@
+{
+ "experiment": "ablation",
+ "date": "2026-12-26T16:46:02.152Z",
+ "machine": {
+  "cpu": "AMD Ryzen 7 250 w/ Radeon 780M Graphics",
+  "cores": 16,
+  "memoryGB": 13.7,
+  "freeGB": 2.2,
+  "os": "win32 10.0.26300",
+  "node": "v24.15.0"
+ },
+ "rows": [
+  {
+   "invariant": "I1",
+   "safeguard": "every hop is checked, not only the last",
+   "tries": 3,
+   "damageWithSafeguard": 0,
+   "damageWithout": 3
+  },
+  {
+   "invariant": "I2",
+   "safeguard": "authority rows stay locked until the send is recorded",
+   "tries": 60,
+   "damageWithSafeguard": 0,
+   "damageWithout": 209
+  },
+  {
+   "invariant": "I2",
+   "safeguard": "a resend needs current authority",
+   "tries": 3,
+   "damageWithSafeguard": 0,
+   "damageWithout": 9
+  },
+  {
+   "invariant": "I3",
+   "safeguard": "the gateway recognises the same action from a restarted agent",
+   "tries": 3,
+   "damageWithSafeguard": 0,
+   "damageWithout": 12
+  },
+  {
+   "invariant": "I3",
+   "safeguard": "\"not found\" counts only after the settling time",
+   "tries": 3,
+   "damageWithSafeguard": 0,
+   "damageWithout": 3
+  },
+  {
+   "invariant": "I4",
+   "safeguard": "the same, when authority is gone",
+   "tries": 3,
+   "damageWithSafeguard": 0,
+   "damageWithout": 3
+  },
+  {
+   "invariant": "I5",
+   "safeguard": "budget rows are locked while they are checked",
+   "tries": 3,
+   "damageWithSafeguard": 0,
+   "damageWithout": 3
+  },
+  {
+   "invariant": "I6",
+   "safeguard": "an approval names one digest",
+   "tries": 3,
+   "damageWithSafeguard": 0,
+   "damageWithout": 3
+  }
+ ]
+}

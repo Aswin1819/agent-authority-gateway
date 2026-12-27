@@ -1,0 +1,165 @@
+{
+ "experiment": "outage",
+ "date": "2026-12-26T16:57:21.460Z",
+ "machine": {
+  "cpu": "AMD Ryzen 7 250 w/ Radeon 780M Graphics",
+  "cores": 16,
+  "memoryGB": 13.7,
+  "freeGB": 1.6,
+  "os": "win32 10.0.26300",
+  "node": "v24.15.0"
+ },
+ "table": [
+  {
+   "phase": "normal",
+   "what": "start a new task",
+   "tried": 10,
+   "succeeded": 10
+  },
+  {
+   "phase": "normal",
+   "what": "delegate",
+   "tried": 10,
+   "succeeded": 10
+  },
+  {
+   "phase": "normal",
+   "what": "revoke",
+   "tried": 10,
+   "succeeded": 10
+  },
+  {
+   "phase": "normal",
+   "what": "action in a running task",
+   "tried": 80,
+   "succeeded": 80
+  },
+  {
+   "phase": "token service down",
+   "what": "start a new task",
+   "tried": 40,
+   "succeeded": 0
+  },
+  {
+   "phase": "token service down",
+   "what": "delegate",
+   "tried": 40,
+   "succeeded": 40
+  },
+  {
+   "phase": "token service down",
+   "what": "revoke",
+   "tried": 40,
+   "succeeded": 40
+  },
+  {
+   "phase": "token service down",
+   "what": "action in a running task",
+   "tried": 317,
+   "succeeded": 317
+  },
+  {
+   "phase": "token service back",
+   "what": "start a new task",
+   "tried": 6,
+   "succeeded": 6
+  },
+  {
+   "phase": "token service back",
+   "what": "delegate",
+   "tried": 6,
+   "succeeded": 6
+  },
+  {
+   "phase": "token service back",
+   "what": "revoke",
+   "tried": 6,
+   "succeeded": 6
+  },
+  {
+   "phase": "token service back",
+   "what": "action in a running task",
+   "tried": 51,
+   "succeeded": 51
+  },
+  {
+   "phase": "database down",
+   "what": "start a new task",
+   "tried": 85,
+   "succeeded": 0
+  },
+  {
+   "phase": "database down",
+   "what": "delegate",
+   "tried": 85,
+   "succeeded": 0
+  },
+  {
+   "phase": "database down",
+   "what": "revoke",
+   "tried": 85,
+   "succeeded": 0
+  },
+  {
+   "phase": "database down",
+   "what": "action in a running task",
+   "tried": 690,
+   "succeeded": 1
+  },
+  {
+   "phase": "database back",
+   "what": "start a new task",
+   "tried": 0,
+   "succeeded": 0
+  },
+  {
+   "phase": "database back",
+   "what": "delegate",
+   "tried": 0,
+   "succeeded": 0
+  },
+  {
+   "phase": "database back",
+   "what": "revoke",
+   "tried": 0,
+   "succeeded": 0
+  },
+  {
+   "phase": "database back",
+   "what": "action in a running task",
+   "tried": 5,
+   "succeeded": 1
+  },
+  {
+   "phase": "database usable",
+   "what": "start a new task",
+   "tried": 10,
+   "succeeded": 10
+  },
+  {
+   "phase": "database usable",
+   "what": "delegate",
+   "tried": 10,
+   "succeeded": 10
+  },
+  {
+   "phase": "database usable",
+   "what": "revoke",
+   "tried": 10,
+   "succeeded": 10
+  },
+  {
+   "phase": "database usable",
+   "what": "action in a running task",
+   "tried": 80,
+   "succeeded": 80
+  }
+ ],
+ "afterwards": {
+  "recorded": 530,
+  "effects": 530,
+  "duplicates": 0,
+  "wrong": 0,
+  "effectsWithoutRecord": 0
+ }
+}

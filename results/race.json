@@ -1,0 +1,3513 @@
+{
+ "experiment": "race",
+ "date": "2026-12-26T16:55:54.319Z",
+ "machine": {
+  "cpu": "AMD Ryzen 7 250 w/ Radeon 780M Graphics",
+  "cores": 16,
+  "memoryGB": 13.7,
+  "freeGB": 1.8,
+  "os": "win32 10.0.26300",
+  "node": "v24.15.0"
+ },
+ "about": "loops through two gateways; token life in ttl mode 2000 ms",
+ "modes": {
+  "lock": {
+   "trials": 100,
+   "senders": 8,
+   "revokeMs": {
+    "n": 100,
+    "p50": 10.25,
+    "p95": 31.48,
+    "p99": 110.47,
+    "max": 110.47
+   },
+   "exposureMs": {
+    "n": 100,
+    "p50": 0,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "trialsWithUnlisted": 0,
+   "landedUnlisted": 0,
+   "landedListed": 0,
+   "raw": [
+    {
+     "revokeMs": 15.074099999999817,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 9.621799999998984,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 11.082899999999427,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 23.134000000000015,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 10.732599999999366,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 11.03099999999904,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 9.138699999999517,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 6.7409999999999854,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 9.239400000000387,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 13.366600000001199,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 8.554900000000998,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 7.541799999999057,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 8.512199999999211,
+     "receipt": 6,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 7.2862999999997555,
+     "receipt": 7,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 9.225600000001577,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 14.412500000000364,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 9.012000000000626,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 11.347700000000259,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 6.2070999999996275,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 7.084500000000844,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 14.089099999999235,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 6.374000000001615,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 6.143000000000029,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 8.605499999999665,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 16.64220000000023,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 6.098399999998946,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 7.430199999998877,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 6.6924999999992,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 8.696500000000015,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 9.935300000001007,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 55.58299999999872,
+     "receipt": 7,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 7.473400000000765,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 11.031299999998737,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 9.17699999999968,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 5.9549000000006345,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 7.699500000000626,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 8.314800000000105,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 7.407199999999648,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 12.933199999999488,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 7.373599999998987,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 6.869599999998172,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 8.297099999999773,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 11.65899999999965,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 7.823800000001938,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 11.708299999998417,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 5.636800000000221,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 9.71179999999731,
+     "receipt": 6,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 16.985399999997753,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 6.531399999999849,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 8.899399999998423,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 6.8308999999972,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 11.98660000000018,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 15.014299999998912,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 6.462400000000343,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 7.85910000000149,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 7.293300000001182,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 6.849799999999959,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 8.655199999997421,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 11.869399999999587,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 10.663100000001577,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 10.250299999999697,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 10.806300000000192,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 8.997299999999086,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 6.4275999999990745,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 8.049299999998766,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 7.026800000003277,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 8.227900000001682,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 19.340899999999237,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 25.417499999999563,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 8.342200000002777,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 14.529700000002777,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 7.559799999999086,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 11.68999999999869,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 9.260599999997794,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 46.62450000000172,
+     "receipt": 6,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 8.404500000000553,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 16.859699999997247,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 18.390299999999115,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 6.4671999999991385,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 11.831200000000536,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 18.561400000002322,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 14.20720000000074,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 18.375200000002224,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 16.511399999999412,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 15.344500000002881,
+     "receipt": 6,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 26.497999999999593,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 21.65769999999975,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 12.971300000001065,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 12.679400000000896,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 12.429000000000087,
+     "receipt": 8,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 29.9984000000004,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 17.830000000001746,
+     "receipt": 8,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 110.47450000000026,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 13.345900000000256,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 10.72899999999936,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 31.481299999999464,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 20.556800000002113,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 23.193599999998696,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 33.06420000000071,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 26.423099999999977,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    }
+   ]
+  },
+  "lock, 32 senders": {
+   "trials": 100,
+   "senders": 32,
+   "revokeMs": {
+    "n": 100,
+    "p50": 37.89,
+    "p95": 87.08,
+    "p99": 145.49,
+    "max": 145.49
+   },
+   "exposureMs": {
+    "n": 100,
+    "p50": 0,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "trialsWithUnlisted": 0,
+   "landedUnlisted": 0,
+   "landedListed": 2,
+   "raw": [
+    {
+     "revokeMs": 47.71549999999843,
+     "receipt": 19,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 46.99669999999605,
+     "receipt": 16,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 29.408199999998033,
+     "receipt": 12,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 26.54819999999745,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 53.68839999999909,
+     "receipt": 10,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 32.37340000000404,
+     "receipt": 19,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 26.959499999997206,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 35.17289999999775,
+     "receipt": 16,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 32.44570000000385,
+     "receipt": 16,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 41.984300000003714,
+     "receipt": 10,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 44.27719999999681,
+     "receipt": 8,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 20.642100000004575,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 52.95490000000427,
+     "receipt": 14,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 25.505799999999,
+     "receipt": 11,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 14.003700000001118,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 24.071600000002945,
+     "receipt": 9,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 21.75250000000233,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 29.32630000000063,
+     "receipt": 16,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 37.52329999999347,
+     "receipt": 17,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 49.96469999999681,
+     "receipt": 15,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 21.879899999999907,
+     "receipt": 6,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 29.506900000000314,
+     "receipt": 8,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 18.61040000000503,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 29.007800000006682,
+     "receipt": 16,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 18.018599999995786,
+     "receipt": 9,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 14.526399999995192,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 18.057800000002317,
+     "receipt": 13,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 25.28519999999844,
+     "receipt": 10,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 34.80739999999787,
+     "receipt": 10,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 30.121399999996356,
+     "receipt": 16,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 28.25209999999788,
+     "receipt": 10,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 14.949599999999919,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 21.29620000000432,
+     "receipt": 11,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 32.60260000000562,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 19.866699999998673,
+     "receipt": 21,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 14.125,
+     "receipt": 7,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 19.098400000002584,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 80.7410000000018,
+     "receipt": 15,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 19.743399999999383,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 22.811399999998685,
+     "receipt": 14,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 15.16939999999886,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 41.91109999999753,
+     "receipt": 8,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 42.06749999999738,
+     "receipt": 7,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 50.87540000000445,
+     "receipt": 15,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 37.894500000002154,
+     "receipt": 8,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 19.0083999999988,
+     "receipt": 6,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 39.831099999995786,
+     "receipt": 10,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 18.340000000003783,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 17.755799999999,
+     "receipt": 11,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 24.196600000002945,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 49.247199999997974,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 46.835400000003574,
+     "receipt": 11,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 64.29370000000199,
+     "receipt": 12,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 48.210299999998824,
+     "receipt": 8,
+     "landedListed": 1,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 30.283800000004703,
+     "receipt": 16,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 37.20379999999568,
+     "receipt": 9,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 34.808499999999185,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 32.699899999999616,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 24.091599999999744,
+     "receipt": 8,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 42.26670000000013,
+     "receipt": 19,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 30.534300000006624,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 47.87129999999888,
+     "receipt": 16,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 21.682800000002317,
+     "receipt": 12,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 40.50089999999909,
+     "receipt": 25,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 34.20299999999406,
+     "receipt": 8,
+     "landedListed": 1,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 55.071100000001024,
+     "receipt": 19,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 33.11170000000129,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 71.068299999999,
+     "receipt": 18,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 80.5627999999997,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 73.7335000000021,
+     "receipt": 18,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 91.24459999999817,
+     "receipt": 17,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 44.43699999999808,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 40.00469999999768,
+     "receipt": 7,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 87.14670000000478,
+     "receipt": 8,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 51.434699999997974,
+     "receipt": 6,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 74.76549999999406,
+     "receipt": 13,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 87.08250000000407,
+     "receipt": 25,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 68.01000000000204,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 68.47279999999591,
+     "receipt": 18,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 58.20390000000043,
+     "receipt": 21,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 35.37159999999858,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 49.66939999999886,
+     "receipt": 13,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 67.54980000000069,
+     "receipt": 10,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 45.16700000000128,
+     "receipt": 11,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 88.5248999999967,
+     "receipt": 15,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 145.49309999999969,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 79.1620999999941,
+     "receipt": 22,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 55.74330000000191,
+     "receipt": 14,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 79.52330000000075,
+     "receipt": 16,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 46.245999999999185,
+     "receipt": 9,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 55.44630000000325,
+     "receipt": 14,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 50.447100000004866,
+     "receipt": 20,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 32.33070000000589,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 44.345900000000256,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 66.24120000000403,
+     "receipt": 16,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 45.887399999999616,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 29.16019999999844,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 32.09000000000378,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 50.25420000000304,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 63.427700000000186,
+     "receipt": 20,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    }
+   ]
+  },
+  "lock without a queue, 32 senders": {
+   "trials": 100,
+   "senders": 32,
+   "revokeMs": {
+    "n": 100,
+    "p50": 53.6,
+    "p95": 138.9,
+    "p99": 2506.94,
+    "max": 2506.94
+   },
+   "exposureMs": {
+    "n": 100,
+    "p50": 0,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "trialsWithUnlisted": 0,
+   "landedUnlisted": 0,
+   "landedListed": 1,
+   "raw": [
+    {
+     "revokeMs": 49.60460000000603,
+     "receipt": 23,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 65.48309999999765,
+     "receipt": 12,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 24.569900000002235,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 38.049199999994016,
+     "receipt": 14,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 39.522200000006706,
+     "receipt": 15,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 21.624100000000908,
+     "receipt": 6,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 87.75359999999637,
+     "receipt": 25,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 53.752800000002026,
+     "receipt": 28,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 30.22040000000561,
+     "receipt": 20,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 38.31750000000466,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 76.11250000000291,
+     "receipt": 12,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 45.80240000000049,
+     "receipt": 26,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 99.49090000000433,
+     "receipt": 19,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 23.590100000001257,
+     "receipt": 9,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 26.951399999990826,
+     "receipt": 10,
+     "landedListed": 1,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 72.44120000000112,
+     "receipt": 11,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 48.18859999999404,
+     "receipt": 30,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 27.115200000000186,
+     "receipt": 12,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 33.19169999999576,
+     "receipt": 10,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 24.316399999996065,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 126.14350000000559,
+     "receipt": 19,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 88.82630000000063,
+     "receipt": 14,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 37.46769999999378,
+     "receipt": 31,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 44.62159999999858,
+     "receipt": 14,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 33.75910000001022,
+     "receipt": 15,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 55.72630000000936,
+     "receipt": 15,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 47.198300000003655,
+     "receipt": 13,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 48.72880000001169,
+     "receipt": 14,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 28.441800000000512,
+     "receipt": 20,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 34.809800000002724,
+     "receipt": 9,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 348.02939999999944,
+     "receipt": 18,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 55.280099999989034,
+     "receipt": 32,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 44.27650000000722,
+     "receipt": 11,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 23.780199999993783,
+     "receipt": 6,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 80.88230000001204,
+     "receipt": 16,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 16.843000000008033,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 37.60420000000158,
+     "receipt": 24,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 47.569799999997485,
+     "receipt": 16,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 57.811599999986356,
+     "receipt": 15,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 40.2155999999959,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 74.39890000000014,
+     "receipt": 20,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 42.93979999999283,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 161.98639999999432,
+     "receipt": 13,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 91.21339999999327,
+     "receipt": 22,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 55.522300000011455,
+     "receipt": 17,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 51.80440000000817,
+     "receipt": 6,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 53.36250000000291,
+     "receipt": 9,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 101.35420000000158,
+     "receipt": 26,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 96.81530000000203,
+     "receipt": 27,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 29.91820000000007,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 53.45440000000235,
+     "receipt": 16,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 60.17519999999786,
+     "receipt": 10,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 49.72359999999753,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 99.36260000000766,
+     "receipt": 31,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 30.72370000000228,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 69.95200000000477,
+     "receipt": 7,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 61.372300000002724,
+     "receipt": 22,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 2506.9376000000047,
+     "receipt": 13,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 54.0963999999949,
+     "receipt": 18,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 43.23910000000615,
+     "receipt": 13,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 68.39949999999953,
+     "receipt": 32,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 62.464300000006915,
+     "receipt": 24,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 33.23520000001008,
+     "receipt": 8,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 65.58840000000782,
+     "receipt": 21,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 54.08870000000752,
+     "receipt": 15,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 121.79239999999118,
+     "receipt": 13,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 53.75680000000284,
+     "receipt": 10,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 34.742800000007264,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 70.89359999999579,
+     "receipt": 13,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 112.56209999999555,
+     "receipt": 13,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 89.19589999999152,
+     "receipt": 15,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 38.49169999999867,
+     "receipt": 10,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 40.38640000000305,
+     "receipt": 13,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 117.31530000000203,
+     "receipt": 26,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 48.43889999999374,
+     "receipt": 7,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 55.94449999999779,
+     "receipt": 6,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 51.090199999991455,
+     "receipt": 8,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 54.38310000000638,
+     "receipt": 23,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 70.22090000000026,
+     "receipt": 24,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 28.724500000011176,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 126.33460000000196,
+     "receipt": 10,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 138.9021000000066,
+     "receipt": 12,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 75.90600000000268,
+     "receipt": 27,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 34.324299999992945,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 45.29910000000382,
+     "receipt": 22,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 148.9076000000059,
+     "receipt": 15,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 64.67329999999492,
+     "receipt": 22,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 75.53229999999166,
+     "receipt": 22,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 44.096999999994296,
+     "receipt": 11,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 35.14449999999488,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 65.79720000000088,
+     "receipt": 15,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 51.20190000000002,
+     "receipt": 15,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 55.17119999999704,
+     "receipt": 8,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 77.04349999999977,
+     "receipt": 30,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 51.310899999996764,
+     "receipt": 17,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 62.86930000000575,
+     "receipt": 15,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 77.5228999999963,
+     "receipt": 26,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 53.6024000000034,
+     "receipt": 16,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 44.6872999999905,
+     "receipt": 8,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 48.751799999998184,
+     "receipt": 16,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    }
+   ]
+  },
+  "check, then send": {
+   "trials": 100,
+   "senders": 8,
+   "revokeMs": {
+    "n": 100,
+    "p50": 11.97,
+    "p95": 21.39,
+    "p99": 88.47,
+    "max": 88.47
+   },
+   "exposureMs": {
+    "n": 100,
+    "p50": 3,
+    "p95": 8,
+    "p99": 15,
+    "max": 15
+   },
+   "trialsWithUnlisted": 89,
+   "landedUnlisted": 324,
+   "landedListed": 0,
+   "raw": [
+    {
+     "revokeMs": 11.40219999999681,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 2,
+     "exposureMs": 3
+    },
+    {
+     "revokeMs": 11.966700000004494,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 4
+    },
+    {
+     "revokeMs": 12.435500000006869,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 3,
+     "exposureMs": 6
+    },
+    {
+     "revokeMs": 10.873000000006869,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 9.123999999996158,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 3,
+     "exposureMs": 3
+    },
+    {
+     "revokeMs": 10.017699999996694,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 7,
+     "exposureMs": 4
+    },
+    {
+     "revokeMs": 8.158800000004703,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 3
+    },
+    {
+     "revokeMs": 8.766300000002957,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 3,
+     "exposureMs": 2
+    },
+    {
+     "revokeMs": 7.897899999996298,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 11
+    },
+    {
+     "revokeMs": 8.876399999993737,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 1,
+     "exposureMs": 2
+    },
+    {
+     "revokeMs": 8.795599999997648,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 5,
+     "exposureMs": 4
+    },
+    {
+     "revokeMs": 8.4771999999939,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 8.549200000008568,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 1,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 7.19100000000617,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 2,
+     "exposureMs": 3
+    },
+    {
+     "revokeMs": 7.927600000009988,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 3
+    },
+    {
+     "revokeMs": 6.69539999999688,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 3,
+     "exposureMs": 3
+    },
+    {
+     "revokeMs": 7.413200000009965,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 6,
+     "exposureMs": 3
+    },
+    {
+     "revokeMs": 6.632599999997183,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 2,
+     "exposureMs": 3
+    },
+    {
+     "revokeMs": 12.282600000005914,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 2
+    },
+    {
+     "revokeMs": 6.51140000000305,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 6.879099999991013,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 3,
+     "exposureMs": 1
+    },
+    {
+     "revokeMs": 8.69989999999234,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 7,
+     "exposureMs": 3
+    },
+    {
+     "revokeMs": 6.946700000000419,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 6,
+     "exposureMs": 2
+    },
+    {
+     "revokeMs": 8.103099999992992,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 6,
+     "exposureMs": 4
+    },
+    {
+     "revokeMs": 6.216300000000047,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 5,
+     "exposureMs": 3
+    },
+    {
+     "revokeMs": 6.142999999996391,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 7.447899999999208,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 1,
+     "exposureMs": 3
+    },
+    {
+     "revokeMs": 7.015299999999115,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 2,
+     "exposureMs": 3
+    },
+    {
+     "revokeMs": 6.720600000000559,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 7,
+     "exposureMs": 2
+    },
+    {
+     "revokeMs": 6.757199999992736,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 5,
+     "exposureMs": 2
+    },
+    {
+     "revokeMs": 6.010099999999511,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 1
+    },
+    {
+     "revokeMs": 6.8004000000073574,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 3,
+     "exposureMs": 2
+    },
+    {
+     "revokeMs": 5.772499999991851,
+     "receipt": 8,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 6.203800000002957,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 2
+    },
+    {
+     "revokeMs": 7.239000000001397,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 7,
+     "exposureMs": 4
+    },
+    {
+     "revokeMs": 7.7335000000020955,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 1
+    },
+    {
+     "revokeMs": 8.293000000005122,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 2
+    },
+    {
+     "revokeMs": 6.893899999995483,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 1
+    },
+    {
+     "revokeMs": 7.008499999996275,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 3,
+     "exposureMs": 1
+    },
+    {
+     "revokeMs": 7.5534999999945285,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 2
+    },
+    {
+     "revokeMs": 6.188899999993737,
+     "receipt": 6,
+     "landedListed": 0,
+     "landedUnlisted": 2,
+     "exposureMs": 2
+    },
+    {
+     "revokeMs": 7.855500000005122,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 5,
+     "exposureMs": 3
+    },
+    {
+     "revokeMs": 8.170200000007753,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 2,
+     "exposureMs": 1
+    },
+    {
+     "revokeMs": 6.53070000000298,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 2,
+     "exposureMs": 1
+    },
+    {
+     "revokeMs": 6.200500000006286,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 3,
+     "exposureMs": 2
+    },
+    {
+     "revokeMs": 6.502399999997579,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 3,
+     "exposureMs": 3
+    },
+    {
+     "revokeMs": 5.816299999991315,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 1
+    },
+    {
+     "revokeMs": 7.835500000001048,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 7,
+     "exposureMs": 4
+    },
+    {
+     "revokeMs": 88.46519999999146,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 3,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 14.241600000008475,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 6
+    },
+    {
+     "revokeMs": 7.004100000005565,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 3,
+     "exposureMs": 2
+    },
+    {
+     "revokeMs": 12.167500000010477,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 7,
+     "exposureMs": 4
+    },
+    {
+     "revokeMs": 19.04879999998957,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 6,
+     "exposureMs": 3
+    },
+    {
+     "revokeMs": 8.477700000003097,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 3
+    },
+    {
+     "revokeMs": 7.068299999998999,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 6,
+     "exposureMs": 3
+    },
+    {
+     "revokeMs": 7.520699999993667,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 2,
+     "exposureMs": 2
+    },
+    {
+     "revokeMs": 13.51810000000114,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 1,
+     "exposureMs": 7
+    },
+    {
+     "revokeMs": 19.18990000001213,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 1
+    },
+    {
+     "revokeMs": 13.910600000002887,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 1
+    },
+    {
+     "revokeMs": 15.495800000004238,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 2,
+     "exposureMs": 3
+    },
+    {
+     "revokeMs": 16.712199999994482,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 3,
+     "exposureMs": 4
+    },
+    {
+     "revokeMs": 28.023800000009942,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 3,
+     "exposureMs": 12
+    },
+    {
+     "revokeMs": 16.98059999999532,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 6,
+     "exposureMs": 8
+    },
+    {
+     "revokeMs": 15.135299999994459,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 3
+    },
+    {
+     "revokeMs": 19.504300000000512,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 5
+    },
+    {
+     "revokeMs": 21.39220000000205,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 8
+    },
+    {
+     "revokeMs": 14.728300000002491,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 5,
+     "exposureMs": 1
+    },
+    {
+     "revokeMs": 15.883300000001327,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 3,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 22.23979999999574,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 1,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 19.245800000004238,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 3
+    },
+    {
+     "revokeMs": 12.935500000006869,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 1,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 13.854699999996228,
+     "receipt": 6,
+     "landedListed": 0,
+     "landedUnlisted": 1,
+     "exposureMs": 2
+    },
+    {
+     "revokeMs": 16.081200000000536,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 7
+    },
+    {
+     "revokeMs": 13.974900000001071,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 1,
+     "exposureMs": 1
+    },
+    {
+     "revokeMs": 13.443299999998999,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 5,
+     "exposureMs": 1
+    },
+    {
+     "revokeMs": 14.533899999994901,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 6
+    },
+    {
+     "revokeMs": 14.472899999993388,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 1
+    },
+    {
+     "revokeMs": 16.1134999999922,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 15.508300000001327,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 5
+    },
+    {
+     "revokeMs": 19.641400000007707,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 16.536000000021886,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 6,
+     "exposureMs": 8
+    },
+    {
+     "revokeMs": 18.433300000004238,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 15.789099999994505,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 5,
+     "exposureMs": 8
+    },
+    {
+     "revokeMs": 19.77499999999418,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 1,
+     "exposureMs": 8
+    },
+    {
+     "revokeMs": 14.688800000003539,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 13.198199999984354,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 19.94789999999921,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 2,
+     "exposureMs": 4
+    },
+    {
+     "revokeMs": 12.856999999989057,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 8,
+     "exposureMs": 15
+    },
+    {
+     "revokeMs": 14.552800000004936,
+     "receipt": 6,
+     "landedListed": 0,
+     "landedUnlisted": 0,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 11.959399999992456,
+     "receipt": 6,
+     "landedListed": 0,
+     "landedUnlisted": 2,
+     "exposureMs": 0
+    },
+    {
+     "revokeMs": 18.453200000018114,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 2,
+     "exposureMs": 7
+    },
+    {
+     "revokeMs": 16.435299999982817,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 1,
+     "exposureMs": 5
+    },
+    {
+     "revokeMs": 15.497099999978673,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 1,
+     "exposureMs": 4
+    },
+    {
+     "revokeMs": 14.256599999993341,
+     "receipt": 7,
+     "landedListed": 0,
+     "landedUnlisted": 1,
+     "exposureMs": 4
+    },
+    {
+     "revokeMs": 23.307600000000093,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 4,
+     "exposureMs": 3
+    },
+    {
+     "revokeMs": 17.23200000001816,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 3,
+     "exposureMs": 9
+    },
+    {
+     "revokeMs": 14.652299999987008,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 2,
+     "exposureMs": 2
+    },
+    {
+     "revokeMs": 15.868100000021514,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 7,
+     "exposureMs": 8
+    },
+    {
+     "revokeMs": 15.771999999997206,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 6,
+     "exposureMs": 7
+    },
+    {
+     "revokeMs": 15.265499999979511,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 1,
+     "exposureMs": 0
+    }
+   ]
+  },
+  "status cached for 1 s": {
+   "trials": 60,
+   "senders": 8,
+   "revokeMs": {
+    "n": 60,
+    "p50": 16.55,
+    "p95": 24.46,
+    "p99": 36.48,
+    "max": 36.48
+   },
+   "exposureMs": {
+    "n": 60,
+    "p50": 869,
+    "p95": 926,
+    "p99": 940,
+    "max": 940
+   },
+   "trialsWithUnlisted": 60,
+   "landedUnlisted": 15348,
+   "landedListed": 0,
+   "raw": [
+    {
+     "revokeMs": 9.366700000013225,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 545,
+     "exposureMs": 919
+    },
+    {
+     "revokeMs": 6.849899999971967,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 540,
+     "exposureMs": 867
+    },
+    {
+     "revokeMs": 7.095100000005914,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 507,
+     "exposureMs": 845
+    },
+    {
+     "revokeMs": 6.8571999999985565,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 428,
+     "exposureMs": 869
+    },
+    {
+     "revokeMs": 9.110799999994924,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 538,
+     "exposureMs": 883
+    },
+    {
+     "revokeMs": 7.1875,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 522,
+     "exposureMs": 848
+    },
+    {
+     "revokeMs": 7.081100000010338,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 392,
+     "exposureMs": 859
+    },
+    {
+     "revokeMs": 8.758099999977276,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 309,
+     "exposureMs": 847
+    },
+    {
+     "revokeMs": 7.832200000004377,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 307,
+     "exposureMs": 864
+    },
+    {
+     "revokeMs": 19.981100000004517,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 230,
+     "exposureMs": 898
+    },
+    {
+     "revokeMs": 18.405999999988126,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 243,
+     "exposureMs": 913
+    },
+    {
+     "revokeMs": 16.976900000008754,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 201,
+     "exposureMs": 847
+    },
+    {
+     "revokeMs": 12.63399999999092,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 240,
+     "exposureMs": 902
+    },
+    {
+     "revokeMs": 23.967199999984587,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 215,
+     "exposureMs": 901
+    },
+    {
+     "revokeMs": 33.477899999998044,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 204,
+     "exposureMs": 815
+    },
+    {
+     "revokeMs": 16.905300000013085,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 196,
+     "exposureMs": 819
+    },
+    {
+     "revokeMs": 15.479699999996228,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 212,
+     "exposureMs": 864
+    },
+    {
+     "revokeMs": 17.31369999999879,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 199,
+     "exposureMs": 844
+    },
+    {
+     "revokeMs": 16.120100000000093,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 220,
+     "exposureMs": 858
+    },
+    {
+     "revokeMs": 17.05329999999958,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 245,
+     "exposureMs": 929
+    },
+    {
+     "revokeMs": 16.27750000002561,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 218,
+     "exposureMs": 906
+    },
+    {
+     "revokeMs": 19.19560000000638,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 216,
+     "exposureMs": 915
+    },
+    {
+     "revokeMs": 16.938400000013644,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 240,
+     "exposureMs": 919
+    },
+    {
+     "revokeMs": 21.32880000001751,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 228,
+     "exposureMs": 918
+    },
+    {
+     "revokeMs": 14.66479999999865,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 221,
+     "exposureMs": 866
+    },
+    {
+     "revokeMs": 21.38310000000638,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 232,
+     "exposureMs": 926
+    },
+    {
+     "revokeMs": 16.067199999990407,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 193,
+     "exposureMs": 822
+    },
+    {
+     "revokeMs": 13.648399999976391,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 232,
+     "exposureMs": 863
+    },
+    {
+     "revokeMs": 15.2043999999878,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 238,
+     "exposureMs": 888
+    },
+    {
+     "revokeMs": 11.065100000007078,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 204,
+     "exposureMs": 912
+    },
+    {
+     "revokeMs": 17.62029999998049,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 199,
+     "exposureMs": 838
+    },
+    {
+     "revokeMs": 16.426000000006752,
+     "receipt": 7,
+     "landedListed": 0,
+     "landedUnlisted": 246,
+     "exposureMs": 921
+    },
+    {
+     "revokeMs": 15.28939999997965,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 234,
+     "exposureMs": 845
+    },
+    {
+     "revokeMs": 15.085499999986496,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 215,
+     "exposureMs": 888
+    },
+    {
+     "revokeMs": 16.145900000003166,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 196,
+     "exposureMs": 911
+    },
+    {
+     "revokeMs": 20.387799999996787,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 206,
+     "exposureMs": 829
+    },
+    {
+     "revokeMs": 19.606499999994412,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 231,
+     "exposureMs": 830
+    },
+    {
+     "revokeMs": 17.232399999978952,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 239,
+     "exposureMs": 914
+    },
+    {
+     "revokeMs": 15.71160000000964,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 198,
+     "exposureMs": 858
+    },
+    {
+     "revokeMs": 16.65730000002077,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 216,
+     "exposureMs": 832
+    },
+    {
+     "revokeMs": 17.14550000001327,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 225,
+     "exposureMs": 830
+    },
+    {
+     "revokeMs": 15.908899999980349,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 230,
+     "exposureMs": 838
+    },
+    {
+     "revokeMs": 12.77160000000731,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 247,
+     "exposureMs": 905
+    },
+    {
+     "revokeMs": 19.23279999999795,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 197,
+     "exposureMs": 854
+    },
+    {
+     "revokeMs": 17.917399999976624,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 201,
+     "exposureMs": 916
+    },
+    {
+     "revokeMs": 24.458600000012666,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 226,
+     "exposureMs": 902
+    },
+    {
+     "revokeMs": 15.774600000004284,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 219,
+     "exposureMs": 940
+    },
+    {
+     "revokeMs": 15.593800000002375,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 228,
+     "exposureMs": 883
+    },
+    {
+     "revokeMs": 14.920199999993201,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 226,
+     "exposureMs": 862
+    },
+    {
+     "revokeMs": 17.356799999979557,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 251,
+     "exposureMs": 922
+    },
+    {
+     "revokeMs": 16.818299999984447,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 223,
+     "exposureMs": 817
+    },
+    {
+     "revokeMs": 18.469499999977415,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 221,
+     "exposureMs": 829
+    },
+    {
+     "revokeMs": 16.54800000000978,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 202,
+     "exposureMs": 832
+    },
+    {
+     "revokeMs": 36.48119999998016,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 211,
+     "exposureMs": 882
+    },
+    {
+     "revokeMs": 21.950299999996787,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 199,
+     "exposureMs": 807
+    },
+    {
+     "revokeMs": 16.35910000000149,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 240,
+     "exposureMs": 890
+    },
+    {
+     "revokeMs": 20.287100000015926,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 214,
+     "exposureMs": 902
+    },
+    {
+     "revokeMs": 17.529799999989336,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 233,
+     "exposureMs": 879
+    },
+    {
+     "revokeMs": 16.697199999995064,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 233,
+     "exposureMs": 857
+    },
+    {
+     "revokeMs": 14.18859999999404,
+     "receipt": 3,
+     "landedListed": 0,
+     "landedUnlisted": 227,
+     "exposureMs": 891
+    }
+   ]
+  },
+  "token lifetime only": {
+   "trials": 20,
+   "senders": 8,
+   "revokeMs": {
+    "n": 20,
+    "p50": 17.12,
+    "p95": 29.19,
+    "p99": 29.19,
+    "max": 29.19
+   },
+   "exposureMs": {
+    "n": 20,
+    "p50": 1839,
+    "p95": 1991,
+    "p99": 1991,
+    "max": 1991
+   },
+   "trialsWithUnlisted": 20,
+   "landedUnlisted": 10513,
+   "landedListed": 0,
+   "raw": [
+    {
+     "revokeMs": 8.019899999984773,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 1043,
+     "exposureMs": 1798
+    },
+    {
+     "revokeMs": 14.597299999993993,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 645,
+     "exposureMs": 1832
+    },
+    {
+     "revokeMs": 16.0964999999851,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 758,
+     "exposureMs": 1819
+    },
+    {
+     "revokeMs": 17.121699999988778,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 644,
+     "exposureMs": 1788
+    },
+    {
+     "revokeMs": 16.60989999998128,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 475,
+     "exposureMs": 1819
+    },
+    {
+     "revokeMs": 19.43289999998524,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 462,
+     "exposureMs": 1814
+    },
+    {
+     "revokeMs": 15.692399999999907,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 451,
+     "exposureMs": 1872
+    },
+    {
+     "revokeMs": 17.710499999986496,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 484,
+     "exposureMs": 1991
+    },
+    {
+     "revokeMs": 19.886100000003353,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 481,
+     "exposureMs": 1896
+    },
+    {
+     "revokeMs": 16.44220000001951,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 480,
+     "exposureMs": 1856
+    },
+    {
+     "revokeMs": 14.263299999991432,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 439,
+     "exposureMs": 1803
+    },
+    {
+     "revokeMs": 20.028200000000652,
+     "receipt": 2,
+     "landedListed": 0,
+     "landedUnlisted": 450,
+     "exposureMs": 1860
+    },
+    {
+     "revokeMs": 18.914400000008754,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 444,
+     "exposureMs": 1879
+    },
+    {
+     "revokeMs": 16.474400000006426,
+     "receipt": 0,
+     "landedListed": 0,
+     "landedUnlisted": 464,
+     "exposureMs": 1795
+    },
+    {
+     "revokeMs": 14.529599999950733,
+     "receipt": 8,
+     "landedListed": 0,
+     "landedUnlisted": 476,
+     "exposureMs": 1983
+    },
+    {
+     "revokeMs": 17.84189999999944,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 437,
+     "exposureMs": 1787
+    },
+    {
+     "revokeMs": 29.19019999995362,
+     "receipt": 4,
+     "landedListed": 0,
+     "landedUnlisted": 465,
+     "exposureMs": 1831
+    },
+    {
+     "revokeMs": 19.89289999997709,
+     "receipt": 5,
+     "landedListed": 0,
+     "landedUnlisted": 432,
+     "exposureMs": 1863
+    },
+    {
+     "revokeMs": 19.042399999976624,
+     "receipt": 1,
+     "landedListed": 0,
+     "landedUnlisted": 497,
+     "exposureMs": 1839
+    },
+    {
+     "revokeMs": 12.646299999963958,
+     "receipt": 8,
+     "landedListed": 0,
+     "landedUnlisted": 486,
+     "exposureMs": 1902
+    }
+   ]
+  }
+ }
+}

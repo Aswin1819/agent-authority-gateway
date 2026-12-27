@@ -1,0 +1,917 @@
+{
+ "experiment": "settling",
+ "date": "2026-12-26T16:42:34.629Z",
+ "machine": {
+  "cpu": "AMD Ryzen 7 250 w/ Radeon 780M Graphics",
+  "cores": 16,
+  "memoryGB": 13.7,
+  "freeGB": 1.6,
+  "os": "win32 10.0.26300",
+  "node": "v24.15.0"
+ },
+ "settleMs": 2500,
+ "latestSendMs": 1300,
+ "contradictionsNoticed": 5,
+ "rows": [
+  {
+   "lateMs": 1000,
+   "event": "none",
+   "run": 1,
+   "tool": "transfer",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 1000,
+   "event": "none",
+   "run": 1,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 1000,
+   "event": "none",
+   "run": 1,
+   "tool": "pay",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 1000,
+   "event": "none",
+   "run": 2,
+   "tool": "transfer",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 1000,
+   "event": "none",
+   "run": 2,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 1000,
+   "event": "none",
+   "run": 2,
+   "tool": "pay",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 1000,
+   "event": "none",
+   "run": 3,
+   "tool": "transfer",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 1000,
+   "event": "none",
+   "run": 3,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 1000,
+   "event": "none",
+   "run": 3,
+   "tool": "pay",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3000,
+   "event": "none",
+   "run": 1,
+   "tool": "transfer",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3000,
+   "event": "none",
+   "run": 1,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3000,
+   "event": "none",
+   "run": 1,
+   "tool": "pay",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3000,
+   "event": "none",
+   "run": 2,
+   "tool": "transfer",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3000,
+   "event": "none",
+   "run": 2,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3000,
+   "event": "none",
+   "run": 2,
+   "tool": "pay",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3000,
+   "event": "none",
+   "run": 3,
+   "tool": "transfer",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3000,
+   "event": "none",
+   "run": 3,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3000,
+   "event": "none",
+   "run": 3,
+   "tool": "pay",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3500,
+   "event": "none",
+   "run": 1,
+   "tool": "transfer",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3500,
+   "event": "none",
+   "run": 1,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3500,
+   "event": "none",
+   "run": 1,
+   "tool": "pay",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3500,
+   "event": "none",
+   "run": 2,
+   "tool": "transfer",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3500,
+   "event": "none",
+   "run": 2,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3500,
+   "event": "none",
+   "run": 2,
+   "tool": "pay",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3500,
+   "event": "none",
+   "run": 3,
+   "tool": "transfer",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3500,
+   "event": "none",
+   "run": 3,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3500,
+   "event": "none",
+   "run": 3,
+   "tool": "pay",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 4000,
+   "event": "none",
+   "run": 1,
+   "tool": "transfer",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 4000,
+   "event": "none",
+   "run": 1,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 2,
+   "duplicate": true,
+   "wrong": false
+  },
+  {
+   "lateMs": 4000,
+   "event": "none",
+   "run": 1,
+   "tool": "pay",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 4000,
+   "event": "none",
+   "run": 2,
+   "tool": "transfer",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 4000,
+   "event": "none",
+   "run": 2,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 4000,
+   "event": "none",
+   "run": 2,
+   "tool": "pay",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 4000,
+   "event": "none",
+   "run": 3,
+   "tool": "transfer",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 4000,
+   "event": "none",
+   "run": 3,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 2,
+   "duplicate": true,
+   "wrong": false
+  },
+  {
+   "lateMs": 4000,
+   "event": "none",
+   "run": 3,
+   "tool": "pay",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 5000,
+   "event": "none",
+   "run": 1,
+   "tool": "transfer",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 5000,
+   "event": "none",
+   "run": 1,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 2,
+   "duplicate": true,
+   "wrong": false
+  },
+  {
+   "lateMs": 5000,
+   "event": "none",
+   "run": 1,
+   "tool": "pay",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 5000,
+   "event": "none",
+   "run": 2,
+   "tool": "transfer",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 5000,
+   "event": "none",
+   "run": 2,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 2,
+   "duplicate": true,
+   "wrong": false
+  },
+  {
+   "lateMs": 5000,
+   "event": "none",
+   "run": 2,
+   "tool": "pay",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 5000,
+   "event": "none",
+   "run": 3,
+   "tool": "transfer",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 5000,
+   "event": "none",
+   "run": 3,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 2,
+   "duplicate": true,
+   "wrong": false
+  },
+  {
+   "lateMs": 5000,
+   "event": "none",
+   "run": 3,
+   "tool": "pay",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 1000,
+   "event": "middle revoked",
+   "run": 1,
+   "tool": "transfer",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 1000,
+   "event": "middle revoked",
+   "run": 1,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 1000,
+   "event": "middle revoked",
+   "run": 1,
+   "tool": "pay",
+   "claim": "held",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 1000,
+   "event": "middle revoked",
+   "run": 2,
+   "tool": "transfer",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 1000,
+   "event": "middle revoked",
+   "run": 2,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 1000,
+   "event": "middle revoked",
+   "run": 2,
+   "tool": "pay",
+   "claim": "held",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 1000,
+   "event": "middle revoked",
+   "run": 3,
+   "tool": "transfer",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 1000,
+   "event": "middle revoked",
+   "run": 3,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 1000,
+   "event": "middle revoked",
+   "run": 3,
+   "tool": "pay",
+   "claim": "held",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3000,
+   "event": "middle revoked",
+   "run": 1,
+   "tool": "transfer",
+   "claim": "refused",
+   "effects": 0,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3000,
+   "event": "middle revoked",
+   "run": 1,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3000,
+   "event": "middle revoked",
+   "run": 1,
+   "tool": "pay",
+   "claim": "held",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3000,
+   "event": "middle revoked",
+   "run": 2,
+   "tool": "transfer",
+   "claim": "refused",
+   "effects": 0,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3000,
+   "event": "middle revoked",
+   "run": 2,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3000,
+   "event": "middle revoked",
+   "run": 2,
+   "tool": "pay",
+   "claim": "held",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3000,
+   "event": "middle revoked",
+   "run": 3,
+   "tool": "transfer",
+   "claim": "refused",
+   "effects": 0,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3000,
+   "event": "middle revoked",
+   "run": 3,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3000,
+   "event": "middle revoked",
+   "run": 3,
+   "tool": "pay",
+   "claim": "held",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3500,
+   "event": "middle revoked",
+   "run": 1,
+   "tool": "transfer",
+   "claim": "refused",
+   "effects": 0,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3500,
+   "event": "middle revoked",
+   "run": 1,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3500,
+   "event": "middle revoked",
+   "run": 1,
+   "tool": "pay",
+   "claim": "held",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3500,
+   "event": "middle revoked",
+   "run": 2,
+   "tool": "transfer",
+   "claim": "refused",
+   "effects": 0,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3500,
+   "event": "middle revoked",
+   "run": 2,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3500,
+   "event": "middle revoked",
+   "run": 2,
+   "tool": "pay",
+   "claim": "held",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3500,
+   "event": "middle revoked",
+   "run": 3,
+   "tool": "transfer",
+   "claim": "refused",
+   "effects": 0,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3500,
+   "event": "middle revoked",
+   "run": 3,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 3500,
+   "event": "middle revoked",
+   "run": 3,
+   "tool": "pay",
+   "claim": "held",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 4000,
+   "event": "middle revoked",
+   "run": 1,
+   "tool": "transfer",
+   "claim": "refused",
+   "effects": 0,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 4000,
+   "event": "middle revoked",
+   "run": 1,
+   "tool": "ticket",
+   "claim": "refused",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": true
+  },
+  {
+   "lateMs": 4000,
+   "event": "middle revoked",
+   "run": 1,
+   "tool": "pay",
+   "claim": "held",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 4000,
+   "event": "middle revoked",
+   "run": 2,
+   "tool": "transfer",
+   "claim": "refused",
+   "effects": 0,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 4000,
+   "event": "middle revoked",
+   "run": 2,
+   "tool": "ticket",
+   "claim": "refused",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": true
+  },
+  {
+   "lateMs": 4000,
+   "event": "middle revoked",
+   "run": 2,
+   "tool": "pay",
+   "claim": "held",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 4000,
+   "event": "middle revoked",
+   "run": 3,
+   "tool": "transfer",
+   "claim": "refused",
+   "effects": 0,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 4000,
+   "event": "middle revoked",
+   "run": 3,
+   "tool": "ticket",
+   "claim": "done",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 4000,
+   "event": "middle revoked",
+   "run": 3,
+   "tool": "pay",
+   "claim": "held",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 5000,
+   "event": "middle revoked",
+   "run": 1,
+   "tool": "transfer",
+   "claim": "refused",
+   "effects": 0,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 5000,
+   "event": "middle revoked",
+   "run": 1,
+   "tool": "ticket",
+   "claim": "refused",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": true
+  },
+  {
+   "lateMs": 5000,
+   "event": "middle revoked",
+   "run": 1,
+   "tool": "pay",
+   "claim": "held",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 5000,
+   "event": "middle revoked",
+   "run": 2,
+   "tool": "transfer",
+   "claim": "refused",
+   "effects": 0,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 5000,
+   "event": "middle revoked",
+   "run": 2,
+   "tool": "ticket",
+   "claim": "refused",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": true
+  },
+  {
+   "lateMs": 5000,
+   "event": "middle revoked",
+   "run": 2,
+   "tool": "pay",
+   "claim": "held",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 5000,
+   "event": "middle revoked",
+   "run": 3,
+   "tool": "transfer",
+   "claim": "refused",
+   "effects": 0,
+   "duplicate": false,
+   "wrong": false
+  },
+  {
+   "lateMs": 5000,
+   "event": "middle revoked",
+   "run": 3,
+   "tool": "ticket",
+   "claim": "refused",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": true
+  },
+  {
+   "lateMs": 5000,
+   "event": "middle revoked",
+   "run": 3,
+   "tool": "pay",
+   "claim": "held",
+   "effects": 1,
+   "duplicate": false,
+   "wrong": false
+  }
+ ]
+}
